@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proxy Real Estate - Core Transactions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdf4ff; /* Very light purple background */
+            -webkit-print-color-adjust: exact; /* Ensures colors print correctly */
+            print-color-adjust: exact;
+        }
+        
+        /* Custom Brand Colors */
+        .text-proxy-primary { color: #830386; } /* Deep Magenta/Purple */
+        .text-proxy-accent { color: #ff3399; } /* Vibrant Pink */
+        .bg-proxy-primary { background-color: #830386; } 
+        .bg-proxy-accent { background-color: #ff3399; } 
+        .border-proxy-primary { border-color: #830386; } 
+        .bg-section-light { background-color: #fff0f6; } 
+        .bg-footer-light { background-color: #f9d5e3; } 
+
+        /* Custom Logo Font Styling */
+        .logo-text-accent { color: #ff99cc; } 
+
+        /* Print Specific Styles */
+        @media print {
+            body { padding: 0; background-color: white; }
+            .no-print { display: none !important; }
+            .shadow-2xl { box-shadow: none !important; }
+            .max-w-7xl { max-width: 100% !important; }
+            .rounded-xl { border-radius: 0 !important; }
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+
+    <!-- Print/Save Button (Hidden when printing) -->
+    <div class="max-w-7xl mx-auto mb-6 flex justify-end no-print">
+        <button onclick="window.print()" class="bg-proxy-primary text-white font-bold py-2 px-6 rounded-full shadow-lg hover:bg-proxy-accent transition duration-300 flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Save as PDF
+        </button>
+    </div>
+
+    <div class="max-w-7xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden border border-pink-100">
+        
+        <!-- HEADER / LOGO BAR -->
+        <header class="p-8 bg-proxy-primary text-white flex justify-between items-center rounded-t-xl">
+            <!-- Logo Text -->
+            <div class="text-4xl font-extrabold tracking-tight">
+                PROXY<span class="logo-text-accent font-normal">RE</span>
+            </div>
+            <!-- Tagline -->
+            <div class="text-sm uppercase font-light tracking-widest text-pink-200 text-right">
+                NYC's Full-Spectrum Real Estate Partner<br>
+                Commercial Rigor & Residential Insight
+            </div>
+        </header>
+
+        <!-- INTRO SECTION -->
+        <div class="p-8 border-b border-pink-200">
+            <h1 class="text-3xl font-bold text-proxy-primary mb-2">Core Transactions & Asset Expertise</h1>
+            <p class="text-gray-700">
+                Proxy Real Estate navigates the full complexity of the New York market. From high-stakes 1031 exchanges and portfolio sales to ground-up development and leasing, our expertise covers every transaction type and asset class.
+            </p>
+        </div>
+
+        <!-- CLIENT CATEGORIES GRID -->
+        <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- COLUMN 1: ACQUISITION & DISPOSITION -->
+            <div class="bg-section-light p-6 rounded-lg border-t-4 border-proxy-primary">
+                <h3 class="text-xl font-bold text-proxy-primary mb-4">Acquisition & Disposition (Sales)</h3>
+                <ul class="space-y-2 text-xs text-gray-700">
+                    <li><span class="font-semibold text-proxy-primary">• 1031 Exchange</span> (Tax-Deferred)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Fee Simple Purchase</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• Portfolio Sales</span> & Sale-Leasebacks</li>
+                    <li><span class="font-semibold text-proxy-primary">• Office to Residential Conversions</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• Commercial Coops & Condos</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• First Time Home Buyers</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• Estate Sales</span> & Auctions</li>
+                    <li><span class="font-semibold text-proxy-primary">• Lease Buyouts</span> & Negotiation</li>
+                    <li><span class="font-semibold text-proxy-primary">• Rent Stabilization / Control</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• Affordable Housing</span></li>
+                    <li><span class="font-semibold text-proxy-primary">• Owner Financing</span></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 2: LEASING & DEVELOPMENT -->
+            <div class="bg-section-light p-6 rounded-lg border-t-4 border-proxy-primary">
+                <h3 class="text-xl font-bold text-proxy-primary mb-4">Leasing & Development</h3>
+                
+                <div class="mb-4">
+                    <h4 class="text-sm font-bold text-proxy-accent uppercase tracking-wider mb-2">Leasing Structures</h4>
+                    <ul class="space-y-2 text-xs text-gray-700">
+                        <li><span class="font-semibold text-proxy-primary">• Gross Lease</span> (Full Service)</li>
+                        <li><span class="font-semibold text-proxy-primary">• Modified Gross Lease</span></li>
+                        <li><span class="font-semibold text-proxy-primary">• Net Lease</span> (N, NN, NNN)</li>
+                        <li><span class="font-semibold text-proxy-primary">• Percentage Lease</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold text-proxy-accent uppercase tracking-wider mb-2">Development</h4>
+                    <ul class="space-y-2 text-xs text-gray-700">
+                        <li><span class="font-semibold text-proxy-primary">• Land Acquisition</span> & Site Selection</li>
+                        <li><span class="font-semibold text-proxy-primary">• Ground Lease</span></li>
+                        <li><span class="font-semibold text-proxy-primary">• Joint Venture (JV)</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- COLUMN 3: ASSET CLASSES -->
+            <div class="bg-section-light p-6 rounded-lg border-t-4 border-proxy-primary">
+                <h3 class="text-xl font-bold text-proxy-primary mb-4">Asset Class Expertise</h3>
+                <ul class="space-y-2 text-xs text-gray-700">
+                    <li><span class="font-semibold text-proxy-primary">• Multifamily</span> (1-4 Units & 5+ Commercial)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Mixed Use</span> & Single Family Homes</li>
+                    <li><span class="font-semibold text-proxy-primary">• Condominiums & Coops</span> (Res/Comm)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Office</span> (Class A, B, C & Medical)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Industrial</span> (Logistics, Mfg, Flex, Data)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Retail</span> (Malls, Strip/Power Centers)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Hospitality</span> (Hotels, AirBnB)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Special Purpose</span> (Self-Storage, Churches)</li>
+                    <li><span class="font-semibold text-proxy-primary">• Land</span> & Farmland</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="p-8 bg-footer-light border-t border-pink-200 flex flex-col md:flex-row justify-between items-center rounded-b-xl">
+            <div class="text-lg font-semibold text-proxy-primary mb-4 md:mb-0">
+                Ready to initiate your next transaction?
+            </div>
+            <div class="text-proxy-primary font-bold">
+                hello@proxyre.io | www.proxyrealestate.io
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
